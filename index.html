@@ -584,25 +584,44 @@
   </div>
 
   <div class="modal-backdrop hidden" id="certificateModal">
-    <div class="modal-card" style="max-width: 640px;">
-      <div class="modal-header">
+    <div class="modal-card cert-modal-card" style="max-width: 680px;">
+      <div class="modal-header cert-no-print">
         <h3>Official Certificate of Achievement</h3>
         <button class="modal-close" id="closeCertModalBtn">&times;</button>
       </div>
-      <div class="modal-body certificate-modal-body">
-        <div class="cert-header-title">Certificate of Achievement</div>
-        <div class="cert-sub">Apex Testing Institute — Digital Assessment</div>
-        <div class="cert-issued-to">This is proudly presented to</div>
-        <div class="cert-name" id="certCandidateName">Student User</div>
-        <div class="cert-desc">
-          For successfully passing the official examination on <strong id="certExamTitle">Assessment Title</strong> with an outstanding score of <strong id="certScoreVal">100%</strong>.
-        </div>
-        <div class="cert-footer-row">
-          <div>Issued Date: <strong id="certDateVal">2026-08-23</strong></div>
-          <div>Verification Code: <strong id="certCodeVal">APEX-2026-9482</strong></div>
+      <div class="modal-body certificate-modal-body" id="certificatePrintArea">
+        <div class="cert-border-outer">
+          <div class="cert-border-inner">
+            <div class="cert-header-title">Certificate of Achievement</div>
+            <div class="cert-sub">Apex Testing Institute — Digital Assessment</div>
+            <div class="cert-divider"></div>
+            <div class="cert-issued-to">This is proudly presented to</div>
+            <div class="cert-name" id="certCandidateName">Student User</div>
+            <div class="cert-desc">
+              For successfully passing the official examination on <strong id="certExamTitle">Assessment Title</strong> with an outstanding score of <strong id="certScoreVal">100%</strong>.
+            </div>
+            <div class="cert-signatures">
+              <div class="cert-sig-block">
+                <div class="cert-sig-line">Apex Assessment Board</div>
+                <div class="cert-sig-title">Authorized Examiner</div>
+              </div>
+              <div class="cert-badge-seal">
+                <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                <span>VERIFIED</span>
+              </div>
+              <div class="cert-sig-block">
+                <div class="cert-sig-line">Director of Examinations</div>
+                <div class="cert-sig-title">Certification Authority</div>
+              </div>
+            </div>
+            <div class="cert-footer-row">
+              <div>Issued Date: <strong id="certDateVal">2026-08-23</strong></div>
+              <div>Verification Code: <strong id="certCodeVal">APEX-2026-9482</strong></div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="modal-footer">
+      <div class="modal-footer cert-no-print">
         <button class="btn btn-secondary btn-md" id="printCertBtn">Print / Save PDF</button>
         <button class="btn btn-primary btn-md" id="dismissCertBtn">Close</button>
       </div>
